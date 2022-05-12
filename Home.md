@@ -1,4 +1,5 @@
 #    Engineering Exploration
+# Gathering Pertinent information
 ## Team 10
 ### Name: Apeksha Morappanavar
 ### Roll no.:1232
