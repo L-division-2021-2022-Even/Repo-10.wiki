@@ -1,7 +1,7 @@
 #    Engineering Exploration
 # 1.Gathering Pertinent information
 ## Team 10
-## Team information
+## 1.1 Team information
 |Sl no. | Student Name | Student USN | Roll no. | Student email id |Contact no. |
 |-------|--------------|-------------|----------|------------------|------------|
 |1.|Shraddha Kulkarni|01fe21bcs203|1219|01fe21bcs203@kletech.ac.in|9482837377|
@@ -9,10 +9,10 @@
 |3.|Mallikarjun Bevur |01fe21bee030|1236|01fe21bee030@kletech.ac.in| 8867452134 |
 |4.|Raj|01fe21bee044|1250|01fe21bee044@keltech.ac.in| 7204256801 |
 
-## Need statement
+## 1.2 Need statement
 KLE tech is organising a tech fest which exhibits different kind of master and slave robots.
 
-## Information table:
+## 1.3 Information table:
 
 ### Name: Apeksha Morappanavar
 ### Roll no.:1232
