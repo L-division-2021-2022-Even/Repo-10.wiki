@@ -7,7 +7,7 @@
 |1.|Shraddha Kulkarni|01fe21bcs203|1219|01fe21bcs203@kletech.ac.in|9482837377|
 |2.|Apeksha Morappanavar|01fe21bcs216|1232|01fe21bcs216@kletech.ac.in| 8105474336 |
 |3.|Mallikarjun Bevur |01fe21bee030|1236|01fe21bee030@kletech.ac.in| 8867452134 |
-|4.|Raj|01fe21bee044|1250|01fe21bee044@keltech.ac.in| 7204256801 |
+|4.|Rajmahammad|01fe21bee044|1250|01fe21bee044@keltech.ac.in| 7204256801 |
 
 ## 1.2 Need statement
 KLE tech is organising a tech fest which exhibits different kind of master and slave robots.
