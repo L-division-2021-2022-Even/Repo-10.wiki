@@ -1,4 +1,4 @@
-## Roll No: 1258
+## Roll No: 1250
 |SL.No|Project|Electronic components|Mechanical component|Mechanism/Working principle|Links|
 |-----|---------|---------------------|---------------|-------------------------|-------------------------|
 |1.|Master clock and slave clock|IC's,transistors,LED's and displays,MOSFETs,IGBTs.|DC motors and stepper motor.|IC is a small chip that can function as an amplifier,oscillator,timer,microprocessor or even computer memory.|www.divinecrikits.com|
