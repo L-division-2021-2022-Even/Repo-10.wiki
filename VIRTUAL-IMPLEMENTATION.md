@@ -1,4 +1,10 @@
 ## VIRTUAL IMPLEMENTATION RESPONSIBILITIES
+|SL.NO|SUB SYSTEM NAME|NAME OF THE LERNER/STUDENT|
+|---------|------------------------|------------------------------|
+|01|Choppng of vegetables|Shraddha Kulkarni,Apeksha Morappanavar|
+|02|Sensing of Vegetables|Mallikarjun Bevur|
+|03|Indication|Rajmahammad|
+
 ## Bill of Materials
 
 |SL. No.|Sub System|Material|Quantity|Specification|Bill|
